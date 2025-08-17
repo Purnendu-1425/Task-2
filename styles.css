@@ -1,0 +1,117 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #e0f7fa, #fce4ec);
+  color: #333;
+}
+header {
+  background: linear-gradient(90deg, #00695c, #00897b);
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+  border-bottom: 4px solid #004d40;
+}
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  background: #004d40;
+  padding: 12px;
+  border-bottom: 3px solid #00332d;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+nav a:hover {
+  color: #ffd54f;
+}
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 30px;
+}
+section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+section:hover {
+  transform: translateY(-5px);
+}
+form input, form button, .todo-input input, .todo-input button {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+form button, .todo-input button {
+  background: #00695c;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+form button:hover, .todo-input button:hover {
+  background: #004d40;
+}
+.error {
+  color: red;
+  font-size: 0.9rem;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+ul li {
+  background: #b2dfdb;
+  margin: 8px 0;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+ul li:hover {
+  background: #80cbc4;
+}
+ul li button {
+  background: #d32f2f;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+ul li button:hover {
+  background: #b71c1c;
+}
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #004d40;
+  color: white;
+  font-size: 0.9rem;
+  margin-top: 20px;
+}
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
